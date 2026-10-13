@@ -21,6 +21,10 @@ const publications: Publication[] = [
     ],
     venue: 'EMNLP Findings 2026',
     image: '/images/publications/assistant-bias.png',
+    links: [
+      { label: 'Webpage', href: 'https://assistantbias.kixlab.org/' },
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2609.00608' },
+    ],
   },
   {
     title: 'Bridging Gulfs in UI Generation through Semantic Guidance',
