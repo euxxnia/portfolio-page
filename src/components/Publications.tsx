@@ -10,6 +10,19 @@ type Publication = {
 
 const publications: Publication[] = [
   {
+    title: 'ReScene: AI-Mediated Proactive Resurfacing of Everyday Experiences',
+    authors: [
+      ME,
+      'Seokhyeon Park',
+      'Soohyun Lee',
+      'Yumin Song',
+      'Jinwook Seo',
+      'Eunkyung Jo',
+    ],
+    venue: 'CHI 2027',
+    image: '/images/publications/rescene.png',
+  },
+  {
     title:
       'Investigating Assistant Bias in LLM User Simulators Using a Role Vector',
     authors: [
@@ -21,6 +34,14 @@ const publications: Publication[] = [
     ],
     venue: 'EMNLP Findings 2026',
     image: '/images/publications/assistant-bias.png',
+    links: [
+      { label: 'Website', href: 'https://assistantbias.kixlab.org/' },
+      {
+        label: 'DOI',
+        href: 'https://doi.org/10.18653/2026.findings-emnlp.2426',
+      },
+      { label: 'PDF', href: 'https://arxiv.org/pdf/2609.00608' },
+    ],
   },
   {
     title: 'Bridging Gulfs in UI Generation through Semantic Guidance',

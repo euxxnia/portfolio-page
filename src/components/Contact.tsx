@@ -19,7 +19,7 @@ const Contact = () => {
       <a href="https://github.com/euxxnia" target="_blank" rel="noreferrer">
         <img src={githubLogo} className="logo" alt="github logo" />
       </a>
-      <a href="mailto:eugene@snu.ac.kr" target="_blank" rel="noreferrer">
+      <a href="mailto:eugene@hcil.snu.ac.kr" target="_blank" rel="noreferrer">
         <img src={mailIcon} className="logo" alt="mail" />
       </a>
     </div>

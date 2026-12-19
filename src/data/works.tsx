@@ -5,6 +5,7 @@ export type Work = {
   date: string;
   keywords: string[];
   image: string;
+  thumbPosition?: string;
   content: string;
 };
 
@@ -16,7 +17,58 @@ export type Work = {
 //   return imageArray;
 // };
 
+const imageRow = (src: string, width = '80%'): string => `
+<div style="display: flex; gap: 10px; padding-top: 20px; justify-content: center;">
+  <img src="${src}" width="${width}" />
+</div>`;
+
 export const works: Work[] = [
+  {
+    id: 14,
+    title: 'PaSST',
+    tags: ['Graphic', 'HCI', 'UXUI'],
+    date: '2026',
+    keywords: ['Research-driven Branding'],
+    image: '/images/works/PaSST/0.jpg',
+    thumbPosition: 'right center',
+    content: `
+서울대학교 디자인과 브랜드디자인프로젝트 수업에서 진행한 2026 졸업전시 작품입니다.
+
+ReScene은 PaSST의 원형이 되었던 연구로, PaSST은 본 연구에서 확인한 '남겨 둔 기록이 다시 필요해지는 순간 먼저 돌아오는 경험'의 서비스 브랜드입니다.
+
+PaSST[파씃]은 ‘저기…'를 뜻하는 의성어 Psst과 과거를 뜻하는 Past를 합친 이름으로, 일상의 기록을 떼어 두었다가 관련된 순간에 불쑥 다시 건네는 모바일 플러그인 브랜드입니다.
+기록은 종이 띠처럼 떼어져 보관되고, 내용에 따라 네 가지 성격으로 다시 나타납니다.
+과거의 내가 남긴 한마디가 지금의 나에게 먼저 말을 거는 순간을 브랜드로 제안합니다.
+
+Created in the Brand Design Project course and presented at the 2026 Graduation Exhibition of the Department of Design, Seoul National University.
+
+ReScene is the research PaSST grew out of. PaSST is the service brand for the experience identified in that study: a record you left behind coming back first, at the moment it is needed again.
+
+PaSST is a mobile plug-in brand named after “psst,” a sound used to get someone’s attention, and “past.” Everyday records are tucked away like detachable strips of paper and unexpectedly return at relevant moments in four voices shaped by their content. What if your past self spoke to you first?
+
+[View the brand manual & research website ↗](https://euxxnia.github.io/psst-web/exhibit.html)
+${[1, 2, 3, 4, 5].map((n) => imageRow(`/images/works/PaSST/${n}.jpg`)).join('')}
+`,
+  },
+  {
+    id: 15,
+    title: 'Personalized\nInterpretive Lens',
+    tags: ['HCI', 'UXUI', 'Dev'],
+    date: '2026',
+    keywords: ['Interactive Web & Exhibition'],
+    image: '/images/works/PersonalizedInterpretiveLens/0.jpg',
+    content: `
+서울대학교 디자인과 UIUX디자인프로젝트 수업에서 진행한 2026 졸업전시 작품입니다.
+
+같은 글을 읽어도 사람마다 정보를 인지하고 소화하는 방식은 다릅니다. 필기와 그래픽 레퍼런스에서 도출한 여섯 읽기 유형을 출발점으로, 각 방식이 새로운 글에 적용되는 모습을 재현했습니다.
+정보 위에 개인의 이해 방식에 맞춘 증강을 제공하는 중간자인 Personalized Interpretive Lens를 제안합니다.
+
+Created in the UIUX Design Project course and presented at the 2026 Graduation Exhibition of the Department of Design, Seoul National University.
+
+Even when reading the same text, people perceive and process information differently. Drawing on annotations and graphic references, this project shows how six reading styles can be applied to new texts. Personalized Interpretive Lens acts as a mediator, augmenting text to suit each reader’s way of making sense of information.
+${[3, 4, 1, 2, 5].map((n) => imageRow(`/images/works/PersonalizedInterpretiveLens/${n}.jpg`)).join('')}
+`,
+  },
   {
     id: 12,
     title: '스마트도서관 리브랜딩',

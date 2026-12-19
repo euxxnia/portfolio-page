@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 
 import About from '../components/About.tsx';
 import Contact from '../components/Contact.tsx';
+import News from '../components/News.tsx';
 import Publications from '../components/Publications.tsx';
 
 const Chevron = () => (
@@ -39,6 +40,7 @@ const MainPage: React.FC = () => {
             . I am particularly interested in personal memory, user interfaces,
             and information representation.
           </p>
+          <News />
           <Publications />
           <nav className="moreLinks">
             <Link className="moreLink" to="/works">
