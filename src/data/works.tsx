@@ -56,7 +56,7 @@ ${[1, 2, 3, 4, 5].map((n) => imageRow(`/images/works/PaSST/${n}.jpg`)).join('')}
     tags: ['HCI', 'UXUI', 'Dev'],
     date: '2026',
     keywords: ['Interactive Web & Exhibition'],
-    image: '/images/works/PersonalizedInterpretiveLens/0.jpg',
+    image: '/images/works/PersonalizedInterpretiveLens/3.jpg',
     content: `
 서울대학교 디자인과 UIUX디자인프로젝트 수업에서 진행한 2026 졸업전시 작품입니다.
 
@@ -66,7 +66,7 @@ ${[1, 2, 3, 4, 5].map((n) => imageRow(`/images/works/PaSST/${n}.jpg`)).join('')}
 Created in the UIUX Design Project course and presented at the 2026 Graduation Exhibition of the Department of Design, Seoul National University.
 
 Even when reading the same text, people perceive and process information differently. Drawing on annotations and graphic references, this project shows how six reading styles can be applied to new texts. Personalized Interpretive Lens acts as a mediator, augmenting text to suit each reader’s way of making sense of information.
-${[3, 4, 1, 2, 5].map((n) => imageRow(`/images/works/PersonalizedInterpretiveLens/${n}.jpg`)).join('')}
+${[4, 0, 1, 2, 5].map((n) => imageRow(`/images/works/PersonalizedInterpretiveLens/${n}.jpg`)).join('')}
 `,
   },
   {
