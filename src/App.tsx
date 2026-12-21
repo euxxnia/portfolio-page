@@ -1,6 +1,13 @@
 import './App.css';
 
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { useEffect } from 'react';
+import {
+  NavigationType,
+  Route,
+  Routes,
+  useLocation,
+  useNavigationType,
+} from 'react-router-dom';
 
 import DefaultHeader from './components/Header';
 import BlogDetailPage from './page/blogDetailPage';
@@ -11,7 +18,13 @@ import WorksPage from './page/worksPage';
 
 const App = () => {
   const location = useLocation();
+  const navigationType = useNavigationType();
   const isMainPage = location.pathname === '/';
+
+  // 새 페이지로 들어가면 맨 위에서 시작 (뒤로 가기는 브라우저가 이전 위치를 복원)
+  useEffect(() => {
+    if (navigationType !== NavigationType.Pop) window.scrollTo(0, 0);
+  }, [location.pathname, navigationType]);
 
   return (
     <>

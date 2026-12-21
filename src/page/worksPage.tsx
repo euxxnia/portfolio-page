@@ -66,7 +66,10 @@ const WorksList: React.FC<WorksListProps> = ({ works: worksFromProps }) => {
             onClick={() => {
               navigate(`/works/${work.id}`);
             }}
-            style={{ backgroundImage: `url(${work.image})` }}
+            style={{
+              backgroundImage: `url(${work.image})`,
+              backgroundPosition: work.thumbPosition,
+            }}
           >
             <div className={styles.itemGradient} />
             <div className={styles.itemInner}>
